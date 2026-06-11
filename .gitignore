@@ -1,0 +1,11 @@
+# Images
+slide-*.jpg
+
+# Unpacked
+unpacked/
+
+# Temporary files
+.~*.pptx
+
+# PDF (large)
+*.pdf
